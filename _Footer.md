@@ -1,1 +1,2 @@
-Back to [Overview](https://github.com/zadam/trilium/wiki)
+> [!NOTE]
+> Our documentation has moved to [docs.triliumnotes.org/](https://docs.triliumnotes.org/).
