@@ -1,0 +1,1 @@
+See https://docs.triliumnotes.org/user-guide/setup/upgrading.
