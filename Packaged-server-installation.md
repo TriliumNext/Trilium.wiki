@@ -1,0 +1,1 @@
+See https://docs.triliumnotes.org/user-guide/setup/server/installation/packaged-server.
