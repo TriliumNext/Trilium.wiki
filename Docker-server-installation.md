@@ -1,1 +1,1 @@
-See https://docs.triliumnotes.org/user-guide/setup/server.
+See https://docs.triliumnotes.org/user-guide/setup/server/installation/docker.
