@@ -1,1 +1,1 @@
-Map
+See https://docs.triliumnotes.org/user-guide/advanced-usage/note-map.
