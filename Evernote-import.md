@@ -1,1 +1,1 @@
-See https://docs.triliumnotes.org/user-guide/concepts/import-export/evernote.
+See https://docs.triliumnotes.org/user-guide/concepts/import-export/import-from-apps/evernote.

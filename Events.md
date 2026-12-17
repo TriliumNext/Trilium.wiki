@@ -1,1 +1,1 @@
-See https://docs.triliumnotes.org/user-guide/scripts/events.
+See https://docs.triliumnotes.org/user-guide/scripts/backend-basics/events.

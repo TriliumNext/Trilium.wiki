@@ -1,1 +1,1 @@
-See https://docs.triliumnotes.org/user-guide/scripts/custom-widget/widget-basics.
+See https://docs.triliumnotes.org/user-guide/scripts/frontend-basics/custom-widget/widget-basics.
